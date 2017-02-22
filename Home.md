@@ -1,4 +1,6 @@
-<b>多边形的故事</b>可以作为一个初学Swift同学的把玩项目，其中涉及到的知识点有：
+**多边形的故事**可以作为一个初学Swift同学的把玩项目
+
+##### 知识点：
 
 - UIPanGestureRecognizer的使用
 - 二维数组布局
@@ -8,26 +10,30 @@
 
 另：自我感觉自己的方法命名还是不错的，也可以把玩一下...
 
-## Feature Overview
+##### 项目结构：
 
-<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Axis-Labels"><img src="http://s3.postimg.org/ub8vnbsdf/Axis_labels.png"></a></p>
+```
+Models
+  ├── Polygon             # 单个多边形的数据模型
+  ├── PCellData           # 自定义的JXPoint数据模型
+  └── PolygonsDataSource  # 整体的数据初始化与数据变更
+Views
+  ├── Pcell               # 自定义的多边形Cell，负责状态与动画的变更显示
+  ├── Canvas              # 核心文件，负责与数据源交互／实时管理Cell／负责触摸交互
+  └── TrendChart          # 分裂度走势图的绘制
+Tools
+  └── Math                # 对多种取随机数的一个封装
+ViewControllers
+  ├── OneViewController   # 与StoryBoard进行配合并自行Canvas的初始化／充值／计时器的调用
+  ......
+  └── FourteenViewController
+```
+##### 功能实现：
 
-------
+- [Canvas布局实现](https://github.com/wokenqingtian/PolygonStory/wiki/Canvas布局实现)
+- [实时走势图的绘制](https://github.com/wokenqingtian/PolygonStory/wiki/实时走势图的绘制)
+- [触摸玩法实现](https://github.com/wokenqingtian/PolygonStory/wiki/触摸玩法实现)
 
-<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Bézier-Curves"><img src="http://s7.postimg.org/xz6qqo4vf/Bezier_Curves.gif"></a></p>
+##### 笔记：
 
-------
-
-<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Entrance-Animation"><img src="http://s27.postimg.org/48cpeql9v/Animation.gif"></a></p>
-
-------
-
-<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Advanced-Calculations"><img src="http://s2.postimg.org/x95asiba1/Calculation.png"></a></p>
-
-------
-
-<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Graph-Snapshots"><img src="http://s23.postimg.org/udz8gg1dn/Snapshots.png"></a></p>
-
-------
-
-<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Touch-Reporting-%28Interactive-Graph%29"><img src="http://s2.postimg.org/fbbdx7xcp/Touch.gif"></a></p>
+* [心路历程](https://github.com/wokenqingtian/PolygonStory/wiki/心路历程)
