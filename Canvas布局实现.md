@@ -6,7 +6,7 @@
 
 根据传入的二维数组来进行二维棋盘的排布。
 
-
+![Canvas](https://github.com/wokenqingtian/PolygonStory/wiki/picture/Canvas.jpg)
 
 不过这里我还单独对CGPoint的进行了一次封装。我的数据源数组除了这个1212...的二维数组，还有一个与之对应的Point二维数组，记录整个棋盘的所有位置的二维坐标。
 

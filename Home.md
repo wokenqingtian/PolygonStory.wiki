@@ -1,11 +1,12 @@
-<b>BEMSimpleLineGraph</b> is a charting library that makes it easy to create beautiful line graphs for iOS.
-Here are the main guidelines that define the project:
+<b>多边形的故事</b>可以作为一个初学Swift同学的把玩项目，其中涉及到的知识点有：
 
-- Easy to set-up and use
-- Lightweight
-- Highly customizable
-- Interactive
-- Focused on one type of graph (line graphs)
+- UIPanGestureRecognizer的使用
+- 二维数组布局
+- CGAffineTransform与UIView的animate的使用
+- 贝塞尔曲线的实时绘制
+- 数据驱动视图的思考思路
+
+另：自我感觉自己的方法命名还是不错的，也可以把玩一下...
 
 ## Feature Overview
 
